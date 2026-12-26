@@ -14,6 +14,25 @@
 
 ---
 
+## 【preface 日々進化中】
+
+<img width="2940" height="1076" alt="preface go" src="https://github.com/user-attachments/assets/275d4472-cc66-48a7-b3aa-68d95199c0b4" />
+
+## 👇 Preface Go 👇 
+
+现在新项目 [Preface Go](https://github.com/Hsiao05/Preface-Go) 使用开源项目 [egoist/MyGo](https://github.com/egoist/mygo) 重写了 Preface 底层代码，低占用、零 WebView、兼容 Windows /macOS / Linux，软件体积缩小 90%，且功能有进化。现在非常推荐直接去新项目 Preface Go 体验 / 使用 Preface。
+
+此 Electron 框架的 Preface 暂时停止维护。
+
+2026 年 12 月 27 日
+
+---
+
+---
+
+---
+
+
 用 AI Agent 干活久了，最费劲的往往不是 Agent 本身，而是“把话说清楚”这一步。心里有个需求，手边有一堆参考资料：几份参考文件、一段聊天记录、一篇初稿。每次都得现编一段话去描述它们。写得潦草，Agent 给不出想要的东西；写得认真，又太花时间。
 
 序就是为这件事做的。它是一个常驻 Windows 后台的小窗口，用法是：
